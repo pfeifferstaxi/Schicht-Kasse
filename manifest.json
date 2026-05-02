@@ -1,0 +1,17 @@
+{
+  "name": "Taxi Schichtrechner",
+  "short_name": "Taxi Rechner",
+  "description": "Ein Tool zum Erfassen von Taxi-Schichten, Fahrpreisen und Trinkgeldern.",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#111827",
+  "theme_color": "#FBBF24",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
